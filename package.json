@@ -1,0 +1,14 @@
+{
+  "name": "openvaim-valorant-mods",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Installer tooling to add a VALORANT-accurate recoil/camera/movement loader and the Prime//2.0 Karambit melee skin to OpenVaim. Ships no game assets.",
+  "license": "MIT",
+  "scripts": {
+    "install-knife": "node knife/install-knife.cjs",
+    "uninstall-knife": "node knife/install-knife.cjs --uninstall"
+  },
+  "dependencies": {
+    "@electron/asar": "^4.3.4"
+  }
+}

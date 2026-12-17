@@ -1,0 +1,18 @@
+node_modules/
+# generated / extracted VALORANT data — never commit (Riot Games IP)
+recoil/out/
+recoil/bin/
+recoil/obj/
+recoil/valorant-recoil.mjs
+recoil/valorant_specs.json
+recoil/valorant_oM.json
+recoil/openvaim_hN.json
+recoil/openvaim_oM.json
+recoil/hN_literal.txt
+recoil/oM_literal.txt
+recoil/*.dll
+# downloaded skin assets (if cached locally)
+knife/assets-cache/
+*.webp
+*.log
+__pycache__/

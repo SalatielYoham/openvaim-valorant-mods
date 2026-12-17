@@ -1,0 +1,261 @@
+{
+ "AK": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_Rifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveRifles.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveRifle.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersRifles.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "AutoPistol": {
+  "move": {
+   "0": "/Game/Equippables/Guns/Sidearms/AutoPistol/FlaggedStability_WalkingMovementError_AutomaticPistol.0",
+   "1": "/Game/Equippables/Guns/Sidearms/AutoPistol/FlaggedStability_RunningMovementError_AutomaticPistol.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpMovementErrorCurvePistol.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurvePistol.0",
+   "4": "/Game/Equippables/Guns/Sidearms/AutoPistol/MovementErrorCurve_OnAscender_AutomaticPistol.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveAutoPistol.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveAutoPistol.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "AutoShotgun": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_Shotguns.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveShotguns.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpMovementErrorCurveShotgun.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveShotguns.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersShotguns_v2.0"
+  },
+  "tag": {},
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "BasePistol": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_Pistol.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_RunningMovementError_Pistol.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpMovementErrorCurvePistol.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurvePistol.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersPistol.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveBasePistol.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveBasePistol.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "BattleRifle": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_Rifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveRifles.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveRifle.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersRifles.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Boltsniper": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/WalkingMovementErrorCurveBoltSniper.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveSniperRifles.0",
+   "2": "INLINE",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveBoltSniper.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersSniperRifles.0"
+  },
+  "tag": {},
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Burst": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_Rifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveRifles.0",
+   "2": "INLINE",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveRifle.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersRifles.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Carbine": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_Rifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveRifles.0",
+   "2": "INLINE",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveRifle.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersRifles.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Compact": {
+  "move": {
+   "0": "/Game/Equippables/Guns/Sidearms/Compact/Stability_WalkingMovementError_CompactPistol.0",
+   "1": "/Game/Equippables/Guns/Sidearms/Compact/Stability_RunningMovementError_CompactPistol.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpMovementErrorCurvePistol.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurvePistol.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersLugerPistol.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveLugerPistol.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveLugerPistol.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "DMR": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_Rifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveRifles.0",
+   "2": "INLINE",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveRifle.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersRifles.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRifles.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Doublesniper": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/WalkingMovementErrorCurveSniperRifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveSniperRifles.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpingMovementErrorCurve_SniperRifles.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveSniperRifles.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersSniperRifles.0"
+  },
+  "tag": {},
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "HMG": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_MachineGuns.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveMachineGuns.0",
+   "2": "INLINE",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveMachineGuns.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersMachineGuns.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveMachineGuns.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveMachineGuns.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Leversniper": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/WalkingMovementErrorCurveSniperRifles.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveSniperRifles.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpingMovementErrorCurve_SniperRifles.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveSniperRifles.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersSniperRifles.0"
+  },
+  "tag": {},
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "LMG": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_MachineGuns.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveMachineGuns.0",
+   "2": "INLINE",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveMachineGuns.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersMachineGuns.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveMachineGuns.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveMachineGuns.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Luger": {
+  "move": {
+   "0": "/Game/Equippables/Guns/Sidearms/Luger/FlaggedStability_WalkingMovementError_LugerPistol.0",
+   "1": "/Game/Equippables/Guns/Sidearms/Luger/FlaggedStability_RunningMovementError_LugerPistol.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpMovementErrorCurvePistol.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurvePistol.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersLugerPistol.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveLugerPistol.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveLugerPistol.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "MP5": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_SMG.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_RunningMovementError_SMG.0",
+   "2": "INLINE",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveSMG.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersSMG.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveSMGs.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveSMGs.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "PumpShotgun": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_Shotguns.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveShotguns.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpMovementErrorCurveShotgun.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveShotguns.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersShotguns_v2.0"
+  },
+  "tag": {},
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Revolver": {
+  "move": {
+   "0": "/Game/Equippables/Guns/Sidearms/Revolver/FlaggedStability_WalkingMovementError_RevolverPistol.0",
+   "1": "/Game/Equippables/Guns/Sidearms/Revolver/FlaggedStability_RunningMovementError_RevolverPistol.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpMovementErrorCurvePistol.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurvePistol.0",
+   "4": "/Game/Equippables/Guns/Sidearms/Revolver/MovementErrorCurve_OnAscender_RevolverPistol.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRevolverPistol.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveRevolverPistol.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Slim": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_Shotguns.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/RunningMovementErrorCurveShotguns.0",
+   "2": "/Game/Equippables/Guns/_Core/Curves/JumpMovementErrorCurveShotgun.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveShotguns.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersShotguns_v2.0"
+  },
+  "tag": {},
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ },
+ "Vector": {
+  "move": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_WalkingMovementError_SMG.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/FlaggedStability_RunningMovementError_SMG.0",
+   "3": "/Game/Equippables/Guns/_Core/Curves/CrouchingMovementErrorCurveSMG.0",
+   "4": "/Game/Equippables/Guns/_Core/Curves/MovementErrorCurveOnAscendersSMG.0"
+  },
+  "tag": {
+   "0": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveSMGs.0",
+   "1": "/Game/Equippables/Guns/_Core/Curves/TaggingOverrideCurveSMGs.0"
+  },
+  "land": "/Game/Equippables/Guns/_Core/Curve_Gun_LandingPenalty_v2.0"
+ }
+}
